@@ -6,6 +6,6 @@ https://learnku.com/docs/laravel/5.5
 {
     public function execute()
     {
-        $this->getRequest()->isPost()
+        $this->getRequest()->isPost() || !$this->formKeyValidator->validate($this->getRequest()
     }
 }`
