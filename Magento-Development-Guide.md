@@ -6,6 +6,8 @@ https://learnku.com/docs/laravel/5.5
 {
     public function execute()
     {
-        $this->getRequest()->isPost() || !$this->formKeyValidator->validate($this->getRequest()
+$getEmail = $this->getRequest()->getParam('email');
+        $this->getRequest()->isPost() || !$this->formKeyValidator->validate($this->getRequest();
+$storeManager = $this->_objectManager->get('\Magento\Store\Model\StoreManagerInterface');
     }
 }`
