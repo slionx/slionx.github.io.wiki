@@ -10,4 +10,13 @@ $getEmail = $this->getRequest()->getParam('email');
         $this->getRequest()->isPost() || !$this->formKeyValidator->validate($this->getRequest();
 $storeManager = $this->_objectManager->get('\Magento\Store\Model\StoreManagerInterface');
     }
+private function getCookieMetadataFactory()
+    {
+        if (!$this->cookieMetadataFactory) {
+            $this->cookieMetadataFactory = \Magento\Framework\App\ObjectManager::getInstance()->get(
+                \Magento\Framework\Stdlib\Cookie\CookieMetadataFactory::class
+            );
+        }
+        return $this->cookieMetadataFactory;
+    }
 }`
